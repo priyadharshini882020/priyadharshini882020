@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Priyadharshini! 👋
 
-<!--
-**priyadharshini882020/priyadharshini882020** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer | React.js | React Native | Node.js
 
-Here are some ideas to get you started:
+I'm a Software Developer interested in building responsive web applications, mobile applications and full-stack solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Skills
+
+- **Frontend:** React.js, React Native, JavaScript, HTML5, CSS3
+- **Backend:** Node.js, Express.js, REST APIs
+- **Databases:** MySQL, PostgreSQL
+- **Tools:** Git, GitHub, Postman, VS Code
+- **Currently Learning:** TypeScript, AWS, Docker, DevOps and Generative AI
+
+### 🚀 Projects
+
+**1. Reception Management System**
+- School reception and visitor management application.
+- Student late-entry, permission and visitor management.
+- React, Vite, Node.js, Express.js and MySQL.
+
+**2. React Native EMS UI Kit**
+- Reusable React Native UI components.
+- Navigation, styling and application structure.
+
+**3. IT Sales, Rental and Service Management System**
+- Application for managing hardware sales, rentals and service operations.
+- Inventory, customer, billing and service tracking.
+
+### 🤖 AI & Continuous Learning
+
+- Exploring LLM integration using AI APIs.
+- Learning prompt engineering and AI application development.
+- Interested in building AI-powered applications.
+
+### 📫 Connect with Me
+
+- GitHub: https://github.com/priyadharshini882020
+- LinkedIn: Add your LinkedIn profile URL here.
+
+**Open to opportunities:** React Developer | React Native Developer | Full Stack Developer
